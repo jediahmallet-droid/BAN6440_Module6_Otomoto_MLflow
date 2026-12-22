@@ -1,0 +1,15 @@
+artifact_path: file:C:/Users/Laptop/PycharmProjects/BAN6440_Module6_Otomoto_MLflow/mlruns/1/models/m-36f644da9d3740d198555cf5e831fe10/artifacts
+flavors:
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+mlflow_version: 3.17.2
+model_id: m-36f644da9d3740d198555cf5e831fe10
+model_size_bytes: 65969
+model_uuid: m-36f644da9d3740d198555cf5e831fe10
+prompts: null
+run_id: 7ab164011d6645e29460ec1c4919d387
+utc_time_created: '2026-10-30 11:32:11.160766'
